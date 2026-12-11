@@ -109,7 +109,7 @@
 
 
 <!--my repository-->
-<h3 align="center">🚀 Repository: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>
+<!--<h3 align="center">🚀 Repository: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>
 <table align="center">
   <tr>
     <td>
@@ -119,7 +119,7 @@
       <img src="https://streak-stats.demolab.com?user=RavinduRB&theme=github-dark-blue&hide_border=true&border_radius=0&locale=en&date_format=%5BY.%5Dn.j&card_width=338&hide_total_contributions=true&hide_current_streak=true" align="center" />
     </td>
   </tr>
-</table>
+</table>-->
 
 
 
@@ -141,7 +141,7 @@
 
 
 <!--break line-->
-<img src="https://github.com/Kavithma-Thushal/Kavithma-Thushal/blob/main/Github/break_line.gif" alt="break line">
+<!--<img src="https://github.com/Kavithma-Thushal/Kavithma-Thushal/blob/main/Github/break_line.gif" alt="break line">-->
 
 <!--my research papers-->
 <h3 align="center">📘 Research Papers: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>
