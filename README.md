@@ -164,8 +164,7 @@
   <div align="center">
       <a href="https://github.com/RavinduRB/Sonora-Music-Player" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/7c1b7b5a-680a-424c-b889-20d1a08f6695" /></a>    
       <a href="https://github.com/RavinduRB/Huecraft" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/73c27135-6f04-4e64-bc19-a23b6a489f83" /></a>
-      <a href="https://github.com/RavinduRB/HelaG" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/17726035-c2d4-4be8-ae3e-84a414c83db3" /></a>
-      <a href="https://github.com/RavinduRB/PDF-Master" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/eae7d2d1-c948-43cc-9ed0-ea212493095e" /></a>    
+      <a href="https://github.com/RavinduRB/HelaG" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/17726035-c2d4-4be8-ae3e-84a414c83db3" /></a>    
   </div>
 
 
