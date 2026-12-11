@@ -250,17 +250,17 @@
 
 <!--my trophies-->
 <!--<h3 align="center">🏆 Trophies: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>-->
-<h3 align="center">📆 Commit Calendar: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>
+<!--<h3 align="center">📆 Commit Calendar: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>-->
   <!--<img src="https://github-profile-trophy.vercel.app?username=RavinduRB&theme=discord&margin-w=8&no-bg=true&no-frame=false&order=4" height="200" alt="trophy graph"  />-->
   
 <!--Commit Calendar-->
-<div align="center">
+<!--<div align="center">
   <img src="https://ghchart.rshah.org/409ba5/RavinduRB" alt="Commit Calendar" width="100%"/>
-</div>
+</div>-->
 
 
 <!--break line-->
-<img src="https://github.com/Kavithma-Thushal/Kavithma-Thushal/blob/main/Github/break_line.gif" alt="break line">
+<!--<img src="https://github.com/Kavithma-Thushal/Kavithma-Thushal/blob/main/Github/break_line.gif" alt="break line">-->
 
 
 
