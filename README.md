@@ -162,6 +162,7 @@
 <!--My Latest Projects-->
 <h3 align="center">🚀 Latest Projects: <img src="https://media.giphy.com/media/Ky5F5Rhn1WRVZmvE5W/giphy.gif" width="60"/></h3>
   <div align="center">
+      <a href="https://github.com/RavinduRB/Percy-full-screen-music-player" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/c5e94f8d-0a7f-4796-8f44-9714f9c9476f" /></a>     
       <a href="https://github.com/RavinduRB/Sonora-Music-Player" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/7c1b7b5a-680a-424c-b889-20d1a08f6695" /></a>    
       <a href="https://github.com/RavinduRB/Huecraft" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/73c27135-6f04-4e64-bc19-a23b6a489f83" /></a>
       <a href="https://github.com/RavinduRB/HelaG" target="_blank"> <img height ="190px"  src="https://github.com/user-attachments/assets/17726035-c2d4-4be8-ae3e-84a414c83db3" /></a>    
